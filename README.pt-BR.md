@@ -14,7 +14,9 @@ Desenhe um mapa de serviços com consentimento comunitário sem identificar domi
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2378/actions).
 
